@@ -1,4 +1,5 @@
 import { initializeApp } from "firebase/app";
+
 const firebaseConfig = {
   apiKey: "AIzaSyC9WOdyNtfIZmQZ7Hyoyqj23vB3JtQhhBU",
   authDomain: "fotocopy-new23.firebaseapp.com",
